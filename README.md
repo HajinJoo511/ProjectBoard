@@ -15,6 +15,9 @@
 </tr>
 <tr>
 <td width="50%" align="center"><br><img src="assets/worktable.png" width="82" alt=""><br><br><strong>작업대</strong><br>템플릿에 사진과 글을 넣어 홍보 이미지를 만드는 편집기<br><br><sub>macOS · 공개 예정</sub><br><br></td>
+<td width="50%" align="center"><br><img src="assets/planaholic.png" width="82" alt=""><br><br><strong>계획중독</strong><br>만다라트, 이키가이 같은 계획 틀을 한 화면에서 쓰는 도구<br><br><sub>웹 앱 · 공개 예정</sub><br><br></td>
+</tr>
+<tr>
 <td width="50%" align="center"><br><a href="https://hajinjoo511.github.io/ProjectBoard/"><img src="assets/classified.svg" width="82" alt=""><br><br><strong>개인 프로젝트</strong></a><br><br><sub>비공개 · 비밀번호 필요</sub><br><br></td>
 </tr>
 </table>
